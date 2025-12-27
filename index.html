@@ -36,9 +36,26 @@
       --secondary-bg: #111827;
     }
 
-    * { box-sizing: border-box; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
-    body { margin: 0; padding: 10px; background: var(--bg); color: var(--text); }
-    .app { max-width: 520px; margin: 0 auto; background: var(--card-bg); border-radius: 16px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); overflow: hidden; }
+    * {
+      box-sizing: border-box;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    body {
+      margin: 0;
+      padding: 10px;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    .app {
+      max-width: 520px;
+      margin: 0 auto;
+      background: var(--card-bg);
+      border-radius: 16px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+      overflow: hidden;
+    }
 
     .app-header {
       padding: 12px 16px;
@@ -47,120 +64,197 @@
       justify-content: center;
       align-items: center;
     }
-    .app-title { font-size: 18px; font-weight: 700; text-align: center; }
 
-    .tabs { display: flex; border-bottom: 1px solid var(--border); overflow-x: auto; }
-    .tab-btn { flex: 1; padding: 8px; font-size: 13px; text-align: center; border: none; background: #f9fafb; cursor: pointer; }
-    body[data-theme="dark"] .tab-btn { background: #020617; color: var(--muted); }
-    .tab-btn.active { background: var(--primary); color: #fff; font-weight: 600; }
+    .app-title {
+      font-size: 18px;
+      font-weight: 700;
+      text-align: center;
+    }
 
-    .section { display: none; padding: 12px 14px 16px; }
-    .section.active { display: block; }
+    .tabs {
+      display: flex;
+      border-bottom: 1px solid var(--border);
+      overflow-x: auto;
+    }
 
-    h2 { font-size: 15px; margin: 8px 0 6px; }
-    h3 { font-size: 13px; margin: 6px 0 4px; }
-    label { font-size: 12px; display: block; margin-bottom: 3px; }
+    .tab-btn {
+      flex: 1;
+      padding: 8px;
+      font-size: 13px;
+      text-align: center;
+      border: none;
+      background: #f9fafb;
+      cursor: pointer;
+    }
+
+    body[data-theme="dark"] .tab-btn {
+      background: #020617;
+      color: var(--muted);
+    }
+
+    .tab-btn.active {
+      background: var(--primary);
+      color: #fff;
+      font-weight: 600;
+    }
+
+    .section {
+      display: none;
+      padding: 12px 14px 16px;
+    }
+
+    .section.active {
+      display: block;
+    }
+
+    h2 {
+      font-size: 15px;
+      margin: 8px 0 6px;
+    }
+
+    h3 {
+      font-size: 13px;
+      margin: 6px 0 4px;
+    }
+
+    label {
+      font-size: 12px;
+      display: block;
+      margin-bottom: 3px;
+    }
+
     input, select {
-      width: 100%; padding: 8px; font-size: 13px;
-      border-radius: 8px; border: 1px solid #d4d4d8;
-      margin-bottom: 8px; background: var(--card-bg); color: var(--text);
+      width: 100%;
+      padding: 8px;
+      font-size: 13px;
+      border-radius: 8px;
+      border: 1px solid #d4d4d8;
+      margin-bottom: 8px;
+      background: var(--card-bg);
+      color: var(--text);
     }
-    body[data-theme="dark"] input, body[data-theme="dark"] select { border-color: var(--border); }
+
+    body[data-theme="dark"] input,
+    body[data-theme="dark"] select {
+      border-color: var(--border);
+    }
+
     button {
-      padding: 9px 12px; border-radius: 999px; border: none;
-      cursor: pointer; font-size: 13px; font-weight: 600;
+      padding: 9px 12px;
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 600;
     }
+
     .btn-primary { background: var(--primary); color: #fff; }
     .btn-secondary { background: var(--secondary-bg); color: var(--text); }
     .btn-danger { background: var(--danger); color: #fff; }
-    .btn-small { padding: 4px 8px; font-size: 11px; border-radius: 999px; }
+    .btn-small { padding: 4px 8px; font-size: 11px; }
 
-    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
-    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
 
-    .card { background: var(--card-muted-bg); border-radius: 10px; padding: 8px 10px; margin-bottom: 8px; }
-    .card-header { display: flex; justify-content: space-between; margin-bottom: 4px; }
-    .card-title { font-size: 13px; font-weight: 600; }
-    .card-sub { font-size: 11px; color: var(--muted); }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 6px;
+    }
 
-    .badge { display: inline-block; padding: 2px 6px; border-radius: 999px; font-size: 10px; }
+    .card {
+      background: var(--card-muted-bg);
+      border-radius: 10px;
+      padding: 8px 10px;
+      margin-bottom: 8px;
+    }
+
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 4px;
+    }
+
+    .card-title {
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .card-sub {
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 2px 6px;
+      border-radius: 999px;
+      font-size: 10px;
+    }
+
     .badge-income { background: #dcfce7; color: #166534; }
     .badge-expense { background: #fee2e2; color: #b91c1c; }
     .badge-loan { background: #cffafe; color: #0f766e; }
     .badge-invest { background: #ede9fe; color: #5b21b6; }
     .badge-transfer { background: #e0f2fe; color: #0369a1; }
 
-    .summary-row { display: flex; gap: 8px; margin-bottom: 8px; }
+    .summary-row {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
     .summary-card {
-      flex: 1; padding: 8px; border-radius: 10px;
-      background: var(--summary-bg); text-align: center; border: 1px solid var(--border);
+      flex: 1;
+      padding: 8px;
+      border-radius: 10px;
+      background: var(--summary-bg);
+      text-align: center;
+      border: 1px solid var(--border);
     }
-    .summary-label { font-size: 11px; color: var(--muted); }
-    .summary-value { font-size: 14px; font-weight: 700; margin-top: 3px; }
 
-    .list { max-height: 260px; overflow-y: auto; margin-top: 6px; }
-    .list-empty { font-size: 12px; color: var(--muted); text-align: center; padding: 8px 0; }
-
-    .filters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; margin-bottom: 6px; }
-    .filters-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin-bottom: 6px; }
-
-    .row-between { display: flex; justify-content: space-between; align-items: center; margin-top: 4px; }
-
-    .canvas-wrap { height: 220px; margin-top: 4px; }
-    canvas { width: 100% !important; height: 100% !important; }
-
-    .pill { font-size: 11px; padding: 2px 8px; border-radius: 999px; background: var(--secondary-bg); display: inline-block; }
-    .muted { font-size: 11px; color: var(--muted); }
-    .small-text { font-size: 11px; }
-
-    .budget-box { border-radius: 10px; padding: 8px; background: var(--card-muted-bg); border: 1px solid var(--border); margin-bottom: 8px; }
-
-    .success-text { color: var(--success); }
-
-    /* Calendar */
-    .calendar { margin-top: 8px; }
-    .cal-grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 3px; font-size: 11px; }
-    .cal-cell { border-radius: 6px; padding: 4px; min-height: 42px; background: var(--card-muted-bg); cursor: pointer; border: 1px solid var(--border); }
-    .cal-cell-empty { background: transparent; border: none; cursor: default; }
-    .cal-cell-header { font-weight: 600; text-align: center; background: transparent; border: none; cursor: default; }
-    .cal-cell-day { font-size: 11px; font-weight: 600; }
-    .cal-cell-amount { font-size: 10px; color: var(--muted); margin-top: 2px; }
-    .cal-cell-selected { outline: 2px solid var(--primary); }
-
-    /* Wallet grid */
-    .wallet-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; max-height: 260px; overflow-y: auto; margin-top: 6px; }
-    .wallet-card { padding: 6px 7px; border-radius: 10px; background: var(--card-muted-bg); border: 1px solid var(--border); }
-    .wallet-name { font-size: 12px; font-weight: 600; }
-    .wallet-line { font-size: 10px; color: var(--muted); }
-    .wallet-net { font-size: 12px; font-weight: 700; margin-top: 2px; text-align: right; }
-
-    /* Category vertical main list */
-    .cat-main-list { display: flex; flex-direction: column; gap: 4px; margin-top: 6px; }
-    .cat-main-item {
-      padding: 6px 10px; border-radius: 999px; border: 1px solid var(--border);
-      font-size: 12px; display: flex; justify-content: space-between; align-items: center;
-      cursor: pointer;
+    .summary-label {
+      font-size: 11px;
+      color: var(--muted);
     }
-    .cat-main-item.active { background: var(--primary); color: #fff; border-color: var(--primary); }
-    .cat-main-count { font-size: 10px; opacity: 0.9; }
 
-    /* Settings menu */
-    .settings-menu { display: flex; flex-direction: column; gap: 6px; margin-top: 6px; }
-    .settings-item {
-      padding: 8px 10px; border-radius: 10px; background: var(--card-muted-bg);
-      border: 1px solid var(--border); font-size: 13px; display: flex;
-      justify-content: space-between; align-items: center; cursor: pointer;
+    .summary-value {
+      font-size: 14px;
+      font-weight: 700;
+      margin-top: 3px;
     }
-    .settings-chevron { font-size: 14px; }
-    .back-link { font-size: 11px; color: var(--muted); margin-bottom: 4px; cursor: pointer; text-decoration: underline; width: fit-content; }
+
+    .list {
+      max-height: 260px;
+      overflow-y: auto;
+      margin-top: 6px;
+    }
+
+    .list-empty {
+      font-size: 12px;
+      color: var(--muted);
+      text-align: center;
+      padding: 8px 0;
+    }
+
+    .row-between {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 4px;
+    }
   </style>
 </head>
+
 <body>
 <div class="app">
+
   <div class="app-header">
     <div class="app-title">💰 Budget Wallet</div>
   </div>
-
   <!-- Tabs -->
   <div class="tabs">
     <button class="tab-btn active" data-target="tab-dashboard">Dashboard</button>
@@ -172,9 +266,10 @@
     <button class="tab-btn" data-target="tab-settings">Settings</button>
   </div>
 
-  <!-- Dashboard -->
+  <!-- ================= DASHBOARD ================= -->
   <div class="section active" id="tab-dashboard">
     <h2>সারাংশ</h2>
+
     <div class="summary-row">
       <div class="summary-card">
         <div class="summary-label">মোট আয়</div>
@@ -185,1659 +280,484 @@
         <div class="summary-value" id="sumExpense">৳ 0</div>
       </div>
     </div>
+
     <div class="summary-row">
       <div class="summary-card">
         <div class="summary-label">নেট ব্যালেন্স</div>
         <div class="summary-value" id="sumNet">৳ 0</div>
       </div>
       <div class="summary-card">
-        <div class="summary-label">ধার + ইনভেস্ট</div>
-        <div class="summary-value" id="sumLoanInvest">৳ 0</div>
+        <div class="summary-label">মোট ধার</div>
+        <div class="summary-value" id="sumLoan">৳ 0</div>
       </div>
     </div>
 
-    <!-- Budget -->
+    <div class="summary-row">
+      <div class="summary-card">
+        <div class="summary-label">মোট ইনভেস্ট</div>
+        <div class="summary-value" id="sumInvest">৳ 0</div>
+      </div>
+    </div>
+
+    <!-- ===== Monthly Budget ===== -->
     <h2>মাসিক বাজেট</h2>
-    <div class="budget-box">
+    <div class="card">
       <div class="grid-2">
         <div>
-          <label for="budgetMonth">মাস</label>
+          <label>মাস</label>
           <input type="month" id="budgetMonth" />
         </div>
         <div>
-          <label for="budgetAmount">Budget (৳)</label>
-          <input type="number" id="budgetAmount" min="0" />
+          <label>Budget (৳)</label>
+          <input type="number" id="budgetAmount" />
         </div>
       </div>
-      <button class="btn-primary" id="budgetSaveBtn" style="width:100%; margin-top:2px;">Budget Save</button>
-      <div class="row-between" style="margin-top:6px;">
-        <div class="small-text">
+      <button class="btn-primary" id="budgetSaveBtn" style="width:100%">Budget Save</button>
+
+      <div class="row-between">
+        <div class="small">
           এই মাসে ব্যয়: <span id="budgetUsed">৳ 0</span><br/>
           Budget: <span id="budgetLimit">Set নেই</span>
         </div>
-        <div class="small-text">
-          Status: <span id="budgetStatus" class="muted">No budget</span>
+        <div class="small">
+          Status: <span id="budgetStatus">No budget</span>
         </div>
       </div>
     </div>
 
+    <!-- ===== Charts ===== -->
     <h2>টাইপ অনুযায়ী গ্রাফ</h2>
-    <div class="canvas-wrap">
+    <div style="height:220px;">
       <canvas id="typeChart"></canvas>
     </div>
 
     <h2 style="margin-top:10px;">Wallet অনুযায়ী গ্রাফ</h2>
-    <div class="canvas-wrap" style="height:230px;">
+    <div style="height:230px;">
       <canvas id="walletChart"></canvas>
     </div>
 
+    <!-- ===== Wallet List ===== -->
     <h2 style="margin-top:10px;">Wallet সমূহ</h2>
-    <div class="muted small-text">Bkash, Nagad, Rocket, Bank, Invest, Card, Cash + কাস্টম wallet যোগ করতে পারবেন।</div>
-    <div id="walletList" class="wallet-grid"></div>
-    <div class="list-empty" id="walletEmpty" style="display:none;">কোনো wallet নেই।</div>
+    <div class="small">
+      Bkash, Nagad, Rocket, Bank, Invest, Card, Cash + Custom wallet
+    </div>
 
+    <div id="walletList" class="grid-2"></div>
+    <div class="list-empty" id="walletEmpty" style="display:none;">
+      কোনো wallet নেই।
+    </div>
+
+    <!-- ===== Add Wallet ===== -->
     <h2 style="margin-top:10px;">নতুন Wallet যোগ করুন</h2>
-    <label for="walletName">Wallet নাম</label>
+    <label>Wallet নাম</label>
     <input id="walletName" placeholder="যেমন: বিকাশ পার্সোনাল, সিটি ব্যাংক…" />
     <button class="btn-primary" id="walletAddBtn">Wallet Add</button>
   </div>
-
-  <!-- Transactions (+ Transfer) -->
+  <!-- ================= TRANSACTION ================= -->
   <div class="section" id="tab-add">
     <h2>লেনদেন</h2>
-    <h3>Normal লেনদেন</h3>
+
     <form id="txForm">
       <input type="hidden" id="editId" />
 
-      <label for="txNote">Description</label>
-      <input id="txNote" placeholder="যেমন: বেতন, বাজার, রেন্ট, রফিক ভাইকে ধার…" />
+      <label>Description</label>
+      <input id="txNote" placeholder="যেমন: বেতন, বাজার, রেন্ট…" />
 
-      <label for="txAmount">Amount (৳)</label>
-      <input type="number" id="txAmount" min="1" step="1" required />
+      <label>Amount (৳)</label>
+      <input type="number" id="txAmount" min="1" />
 
-      <label for="txDate">Date</label>
-      <input type="date" id="txDate" required />
+      <label>Date</label>
+      <input type="date" id="txDate" />
 
-      <label for="txWallet">Wallet</label>
-      <select id="txWallet" required></select>
+      <label>Wallet</label>
+      <select id="txWallet"></select>
 
-      <label for="txCategoryMain">Category</label>
-      <select id="txCategoryMain" required></select>
+      <label>Category</label>
+      <select id="txCategoryMain"></select>
 
-      <label for="txSubcategory">Sub category</label>
-      <select id="txSubcategory" required></select>
+      <label>Sub category</label>
+      <select id="txSubcategory"></select>
 
       <div id="loanPartyWrapper" style="display:none;">
-        <label for="txParty">Loan Party (ধার কার / কার কাছে)</label>
-        <input id="txParty" placeholder="যেমন: রফিক ভাই, ছোটভাই, ক্লায়েন্ট…" />
+        <label>Loan Party</label>
+        <input id="txParty" placeholder="যেমন: রফিক ভাই" />
       </div>
 
-      <button type="submit" class="btn-primary" style="margin-top:4px;" id="txSubmitBtn">
-        সেভ করুন
-      </button>
+      <button type="submit" class="btn-primary">Save</button>
     </form>
-    <div id="txMessage" class="small-text success-text" style="margin-top:6px; display:none;">
+
+    <div class="list-empty" id="txMessage" style="display:none;">
       লেনদেন সম্পূর্ণ হয়েছে ✔
-    </div>
-    <div class="small-text muted" id="editHint" style="margin-top:4px; display:none;">
-      আপনি এখন একটি লেনদেন এডিট করছেন। শেষ হলে আবার নতুন লেনদেন যোগ করতে পারবেন।
-    </div>
-
-    <h3 style="margin-top:12px;">Wallet Transfer</h3>
-    <div class="small-text muted">
-      যেমন: ব্যাংক → বিকাশ, ব্যাংক → ক্যাশ। এটি শুধু Wallet এর মধ্যে টাকা স্থানান্তর, Income/Expense বাড়াবে না।
-    </div>
-    <form id="transferForm" style="margin-top:6px;">
-      <label for="trFrom">From Wallet</label>
-      <select id="trFrom" required></select>
-
-      <label for="trTo">To Wallet</label>
-      <select id="trTo" required></select>
-
-      <label for="trAmount">Amount (৳)</label>
-      <input type="number" id="trAmount" min="1" step="1" required />
-
-      <label for="trDate">Date</label>
-      <input type="date" id="trDate" required />
-
-      <label for="trNote">Note (optional)</label>
-      <input id="trNote" placeholder="যেমন: বেতন থেকে বিকাশে, ক্যাশে তোলা…" />
-
-      <button type="submit" class="btn-primary" style="margin-top:4px;">Transfer Save</button>
-    </form>
-    <div id="trMessage" class="small-text success-text" style="margin-top:6px; display:none;">
-      Transfer সম্পূর্ণ হয়েছে ✔
     </div>
   </div>
 
-  <!-- History -->
+  <!-- ================= HISTORY ================= -->
   <div class="section" id="tab-history">
     <div class="row-between">
       <h2>History</h2>
       <button class="btn-primary btn-small" id="btnExportPdf">PDF Export</button>
     </div>
-    <div class="filters-3">
+
+    <div class="grid-3">
       <div>
-        <label for="filterMonth">Month</label>
+        <label>Month</label>
         <input type="month" id="filterMonth" />
       </div>
       <div>
-        <label for="filterWallet">Wallet</label>
+        <label>Wallet</label>
         <select id="filterWallet"></select>
       </div>
       <div>
-        <label for="filterCategoryMain">Category</label>
+        <label>Category</label>
         <select id="filterCategoryMain"></select>
       </div>
     </div>
-    <div class="filters">
+
+    <div class="grid-2">
       <div>
-        <label for="filterSubcategory">Sub category</label>
+        <label>Sub category</label>
         <select id="filterSubcategory"></select>
       </div>
       <div>
-        <label for="filterText">Search (Description)</label>
-        <input id="filterText" placeholder="বাজার, বেতন, গিফট…" />
+        <label>Search</label>
+        <input id="filterText" placeholder="বাজার, বেতন…" />
       </div>
     </div>
 
     <div id="historyList" class="list"></div>
-    <div class="list-empty" id="historyEmpty" style="display:none;">কোনো লেনদেন পাওয়া যায়নি।</div>
+    <div class="list-empty" id="historyEmpty" style="display:none;">
+      কোনো লেনদেন পাওয়া যায়নি।
+    </div>
   </div>
 
-  <!-- Loan Tracking -->
+  <!-- ================= LOAN ================= -->
   <div class="section" id="tab-loan">
     <h2>Loan ট্র্যাকিং</h2>
-    <div class="small-text muted">
-      এখানে শুধুমাত্র Loan টাইপ লেনদেন (Category: Loan) দেখাবে।<br/>
-      Sub category অনুযায়ী “ধার দিয়েছি / ধার নিয়েছি” এবং Party অনুযায়ী Net হিসাব।
+    <div class="small">
+      এখানে শুধুমাত্র Loan টাইপ লেনদেন দেখাবে।
     </div>
-    <div id="loanSummary" class="card small-text" style="margin-top:6px;"></div>
-    <h2 style="margin-top:8px;">Party অনুযায়ী Loan</h2>
+
+    <div id="loanSummary" class="card"></div>
+
+    <h2>Party অনুযায়ী Loan</h2>
     <div id="loanPartyList" class="list"></div>
-    <div class="list-empty" id="loanEmpty" style="display:none;">কোনো Loan লেনদেন নেই।</div>
+
+    <div class="list-empty" id="loanEmpty" style="display:none;">
+      কোনো Loan লেনদেন নেই।
+    </div>
   </div>
 
-  <!-- Category & Subcategory -->
+  <!-- ================= CATEGORY ================= -->
   <div class="section" id="tab-category">
     <h2>Category & Sub category</h2>
-    <div class="muted small-text">
-      Main Category গুলো ভার্টিক্যাল লিস্টে থাকবে। একটা সিলেক্ট করলে নিচে শুধু সেই ক্যাটাগরির Sub category দেখাবে।
+
+    <div id="catMainList" class="list"></div>
+
+    <h3>Sub category গুলো</h3>
+    <div id="catSubList" class="list"></div>
+
+    <div class="list-empty" id="catEmpty" style="display:none;">
+      এই ক্যাটাগরিতে কোনো Sub category নেই।
     </div>
 
-    <div id="catMainList" class="cat-main-list"></div>
-
-    <h3 style="margin-top:8px;">Sub category গুলো</h3>
-    <div id="catSubList" class="list"></div>
-    <div class="list-empty" id="catEmpty" style="display:none;">এই ক্যাটাগরিতে কোনো Sub category নেই।</div>
-
-    <h2 style="margin-top:10px;">নতুন Sub category যোগ করুন</h2>
-    <label for="catMain">Category</label>
+    <h2>নতুন Sub category যোগ করুন</h2>
+    <label>Category</label>
     <select id="catMain"></select>
 
-    <label for="catName">Sub category নাম</label>
-    <input id="catName" placeholder="যেমন: বেতন, বোনাস, গিফট…" />
+    <label>Sub category নাম</label>
+    <input id="catName" />
 
-    <button class="btn-primary" id="catAddBtn" style="margin-top:4px;">Sub category Add</button>
+    <button class="btn-primary" id="catAddBtn">Sub category Add</button>
   </div>
 
-  <!-- Calendar -->
+  <!-- ================= CALENDAR ================= -->
   <div class="section" id="tab-calendar">
     <h2>ক্যালেন্ডার</h2>
+
     <div class="grid-2">
       <div>
-        <label for="calMonth">Month</label>
+        <label>Month</label>
         <input type="month" id="calMonth" />
       </div>
-      <div style="display:flex; align-items:flex-end; justify-content:flex-end;">
+      <div class="row-between">
         <button class="btn-secondary btn-small" id="calTodayBtn">আজকের মাস</button>
       </div>
     </div>
 
-    <div class="calendar">
-      <div class="cal-grid" id="calendarGrid"></div>
-    </div>
+    <div id="calendarGrid" class="grid-3"></div>
 
-    <div id="calendarSummary" class="card small-text" style="margin-top:8px;">
-      কোনো তারিখে ট্যাপ করলে সেই দিনের লেনদেনের সারাংশ এখানে দেখাবে।
+    <div id="calendarSummary" class="card">
+      কোনো তারিখে ট্যাপ করলে সেই দিনের লেনদেন দেখাবে।
     </div>
   </div>
 
-  <!-- Settings / Account -->
+  <!-- ================= SETTINGS ================= -->
   <div class="section" id="tab-settings">
     <h2>Settings</h2>
 
-    <!-- Settings home menu -->
-    <div id="settingsHome">
-      <div class="settings-menu">
-        <div class="settings-item" id="settingsItemAccount">
-          <span>My Account</span>
-          <span class="settings-chevron">›</span>
-        </div>
-        <div class="settings-item" id="settingsItemTheme">
-          <span>Theme</span>
-          <span class="settings-chevron">›</span>
-        </div>
-        <div class="settings-item" id="settingsItemSignout">
-          <span>Sign out</span>
-          <span class="settings-chevron">⇦</span>
-        </div>
-      </div>
-    </div>
-
-    <!-- My Account view -->
-    <div id="settingsAccountView" style="display:none;">
-      <div class="back-link" id="backFromAccount">← Back</div>
-      <div id="accountStatus" class="small-text muted">You are not signed in.</div>
-
-      <div id="authForms">
-        <h3>Sign Up</h3>
-        <label for="suEmail">Email (Gmail use করুন)</label>
-        <input id="suEmail" type="email" placeholder="yourname@gmail.com" />
-        <label for="suPassword">Password</label>
-        <input id="suPassword" type="password" placeholder="নতুন পাসওয়ার্ড" />
-        <button class="btn-primary" id="btnSignUp" style="margin-bottom:8px;">Sign Up</button>
-
-        <h3>Sign In</h3>
-        <label for="siEmail">Email</label>
-        <input id="siEmail" type="email" placeholder="yourname@gmail.com" />
-        <label for="siPassword">Password</label>
-        <input id="siPassword" type="password" placeholder="পাসওয়ার্ড" />
-        <button class="btn-secondary" id="btnSignIn" style="margin-top:4px;">Sign In</button>
-
-        <div class="small-text muted" style="margin-top:4px;">
-          Forgot password? → এখানে আমরা লোকাল স্টোরে পাসওয়ার্ড hash করে রাখছি, আলাদা reset সিস্টেম নেই। চাইলে নতুন Email দিয়ে আবার Sign Up করতে পারবেন।
-        </div>
-      </div>
-
-      <div id="accountActions" style="display:none; margin-top:8px;">
-        <div class="small-text">
-          Logged in as: <span id="currentUserEmail" style="font-weight:600;"></span>
-        </div>
-
-        <h3 style="margin-top:8px;">Backup & Restore</h3>
-        <button class="btn-primary btn-small" id="btnBackup">Backup (Download JSON)</button>
-        <button class="btn-secondary btn-small" id="btnRestoreTrigger" style="margin-left:4px;">Restore (Upload JSON)</button>
-        <input type="file" id="restoreFile" style="display:none;" accept=".json" />
-        <div class="small-text muted" style="margin-top:4px;">
-          Backup ফাইলটা আপনি Gmail / Google Drive / ইমেইলে রেখে দিতে পারেন। পরে Restore দিয়ে আবার লোড করতে পারবেন।
-        </div>
-      </div>
-    </div>
-
-    <!-- Theme view -->
-    <div id="settingsThemeView" style="display:none;">
-      <div class="back-link" id="backFromTheme">← Back</div>
-      <h3>Theme</h3>
-      <div class="small-text muted" style="margin-bottom:4px;">
-        Light / Dark theme টগল করতে নিচের বাটনে চাপ দিন।
-      </div>
-      <button class="btn-secondary btn-small" id="themeToggle">Toggle Dark / Light</button>
+    <div class="card">
+      <button class="btn-secondary" id="themeToggle">
+        Toggle Dark / Light
+      </button>
     </div>
   </div>
-</div>
-
 <script>
-  // --------- Helpers ----------
-  const LS_KEY = 'budgetWalletApp_v5';
+/* ================= STATE & HELPERS ================= */
 
-  const MAIN_CATEGORIES = [
-    { id: 'income', label: 'Income' },
-    { id: 'expense', label: 'Expense' },
-    { id: 'loan', label: 'Loan' },
-    { id: 'invest', label: 'Investment' }
+const LS_KEY = 'budgetWalletApp_v5';
+
+const MAIN_CATEGORIES = [
+  { id: 'income', label: 'Income' },
+  { id: 'expense', label: 'Expense' },
+  { id: 'loan', label: 'Loan' },
+  { id: 'invest', label: 'Investment' }
+];
+
+let state = {
+  wallets: [],
+  subcategories: [],
+  transactions: [],
+  budgets: {},
+  theme: 'light'
+};
+
+function uid(p){
+  return p+'-'+Date.now().toString(36)+'-'+Math.random().toString(16).slice(2);
+}
+
+function formatAmount(v){
+  return '৳ ' + (v||0).toLocaleString('en-US');
+}
+
+function monthFromDate(d){
+  return d ? d.slice(0,7) : '';
+}
+
+function typeLabel(t){
+  if(t==='income')return 'Income';
+  if(t==='expense')return 'Expense';
+  if(t==='loan')return 'Loan';
+  if(t==='invest')return 'Investment';
+  if(t==='transfer')return 'Transfer';
+  return t;
+}
+/* ================= DEFAULT DATA ================= */
+
+function initDefaults() {
+  state.wallets = [
+    { id:'w-bkash', name:'বিকাশ', builtin:true },
+    { id:'w-nagad', name:'নগদ', builtin:true },
+    { id:'w-rocket', name:'রকেট', builtin:true },
+    { id:'w-bank', name:'ব্যাংক', builtin:true },
+    { id:'w-invest', name:'ইনভেস্ট', builtin:true },
+    { id:'w-card', name:'কার্ড', builtin:true },
+    { id:'w-cash', name:'ক্যাশ', builtin:true }
   ];
 
-  function currentMonth() {
-    return new Date().toISOString().slice(0, 7);
-  }
-  function monthFromDate(dateStr) {
-    return dateStr ? dateStr.slice(0, 7) : '';
-  }
-  function uid(prefix) {
-    return prefix + '-' + Date.now().toString(36) + '-' + Math.random().toString(16).slice(2);
-  }
-  function formatAmount(v) {
-    return '৳ ' + (v || 0).toLocaleString('en-US');
-  }
-  function typeLabel(t) {
-    if (t === 'income') return 'Income';
-    if (t === 'expense') return 'Expense';
-    if (t === 'loan') return 'Loan';
-    if (t === 'invest') return 'Investment';
-    if (t === 'transfer') return 'Transfer';
-    return t;
-  }
+  state.subcategories = [
+    { id:'s-salary', name:'বেতন', main:'income', builtin:true },
+    { id:'s-bonus', name:'বোনাস', main:'income', builtin:true },
 
-  // --------- State ----------
-  let state = {
-    wallets: [],
-    subcategories: [],
-    transactions: [],   // {id, note, amount, date, walletId, type, subId, party?, kind?('normal'|'transfer'), fromWalletId?, toWalletId?}
-    budgets: {},
-    theme: 'light',
-    users: [],          // {email, passwordHash}
-    currentUser: null   // email string
-  };
+    { id:'s-food', name:'খাবার', main:'expense', builtin:true },
+    { id:'s-rent', name:'ভাড়া', main:'expense', builtin:true },
 
-  let activeCatMain = 'income';
+    { id:'s-loan-given', name:'ধার দিয়েছি', main:'loan', builtin:true },
+    { id:'s-loan-taken', name:'ধার নিয়েছি', main:'loan', builtin:true },
 
-  function initDefaults() {
-    state.wallets = [
-      { id: 'w-bkash', name: 'বিকাশ', builtin: true },
-      { id: 'w-nagad', name: 'নগদ', builtin: true },
-      { id: 'w-rocket', name: 'রকেট', builtin: true },
-      { id: 'w-bank', name: 'ব্যাংক', builtin: true },
-      { id: 'w-invest', name: 'ইনভেস্ট', builtin: true },
-      { id: 'w-card', name: 'ক্রেডিট কার্ড', builtin: true },
-      { id: 'w-cash', name: 'ক্যাশ', builtin: true }
-    ];
-    state.subcategories = [
-      // Income
-      { id: 's-salary', name: 'বেতন', main: 'income', builtin: true },
-      { id: 's-bonus', name: 'বোনাস', main: 'income', builtin: true },
-      { id: 's-gift', name: 'গিফট', main: 'income', builtin: true },
-      { id: 's-invest-bonus', name: 'ইনভেস্টমেন্ট বোনাস', main: 'income', builtin: true },
-      // Expense
-      { id: 's-food', name: 'খাবার', main: 'expense', builtin: true },
-      { id: 's-transport', name: 'যাতায়াত', main: 'expense', builtin: true },
-      { id: 's-bill', name: 'বিল (ইউটিলিটি)', main: 'expense', builtin: true },
-      { id: 's-rent', name: 'বাড়ি ভাড়া', main: 'expense', builtin: true },
-      { id: 's-others-exp', name: 'অন্যান্য ব্যয়', main: 'expense', builtin: true },
-      // Loan
-      { id: 's-loan-given', name: 'ধার দিয়েছি', main: 'loan', builtin: true },
-      { id: 's-loan-taken', name: 'ধার নিয়েছি', main: 'loan', builtin: true },
-      // Invest
-      { id: 's-dps', name: 'DPS', main: 'invest', builtin: true },
-      { id: 's-fdr', name: 'FDR', main: 'invest', builtin: true },
-      { id: 's-stocks', name: 'শেয়ার / স্টক', main: 'invest', builtin: true },
-      { id: 's-other-invest', name: 'অন্যান্য ইনভেস্ট', main: 'invest', builtin: true }
-    ];
-    state.transactions = [];
-    state.budgets = {};
-    state.theme = 'light';
-    state.users = [];
-    state.currentUser = null;
-  }
+    { id:'s-dps', name:'DPS', main:'invest', builtin:true },
+    { id:'s-fdr', name:'FDR', main:'invest', builtin:true }
+  ];
 
-  function loadState() {
-    try {
-      const raw = localStorage.getItem(LS_KEY);
-      if (raw) {
-        state = JSON.parse(raw);
-        if (!state.wallets) state.wallets = [];
-        if (!state.subcategories) state.subcategories = [];
-        if (!state.transactions) state.transactions = [];
-        if (!state.budgets) state.budgets = {};
-        if (!state.theme) state.theme = 'light';
-        if (!state.users) state.users = [];
-      } else {
-        initDefaults();
-        saveState();
-      }
-    } catch (e) {
-      console.error('load error', e);
+  state.transactions = [];
+  state.budgets = {};
+  state.theme = 'light';
+}
+
+/* ================= LOAD / SAVE ================= */
+
+function loadState(){
+  const raw = localStorage.getItem(LS_KEY);
+  if(raw){
+    try{
+      state = JSON.parse(raw);
+    }catch(e){
       initDefaults();
     }
+  }else{
+    initDefaults();
   }
+}
 
-  function saveState() {
-    try {
-      localStorage.setItem(LS_KEY, JSON.stringify(state));
-    } catch (e) {
-      console.error('save error', e);
-    }
-  }
+function saveState(){
+  localStorage.setItem(LS_KEY, JSON.stringify(state));
+}
 
-  function getWalletById(id) {
-    return state.wallets.find(w => w.id === id);
-  }
-  function getSubcategoryById(id) {
-    return state.subcategories.find(s => s.id === id);
-  }
-  function getSubcategoriesByMain(main) {
-    return state.subcategories.filter(s => s.main === main);
-  }
+loadState();
 
-  // --------- DOM refs ----------
-  const tabButtons = document.querySelectorAll('.tab-btn');
-  const sections = document.querySelectorAll('.section');
+/* ================= THEME ================= */
 
-  // Summary
-  const sumIncomeEl = document.getElementById('sumIncome');
-  const sumExpenseEl = document.getElementById('sumExpense');
-  const sumNetEl = document.getElementById('sumNet');
-  const sumLoanInvestEl = document.getElementById('sumLoanInvest');
+function applyTheme(){
+  document.body.setAttribute('data-theme', state.theme);
+}
 
-  // Budget
-  const budgetMonthInput = document.getElementById('budgetMonth');
-  const budgetAmountInput = document.getElementById('budgetAmount');
-  const budgetSaveBtn = document.getElementById('budgetSaveBtn');
-  const budgetUsedEl = document.getElementById('budgetUsed');
-  const budgetLimitEl = document.getElementById('budgetLimit');
-  const budgetStatusEl = document.getElementById('budgetStatus');
+applyTheme();
 
-  // Wallets
-  const walletListEl = document.getElementById('walletList');
-  const walletEmptyEl = document.getElementById('walletEmpty');
-  const walletNameInput = document.getElementById('walletName');
-  const walletAddBtn = document.getElementById('walletAddBtn');
-
-  // Tx form
-  const txForm = document.getElementById('txForm');
-  const editIdInput = document.getElementById('editId');
-  const txNoteInput = document.getElementById('txNote');
-  const txAmountInput = document.getElementById('txAmount');
-  const txDateInput = document.getElementById('txDate');
-  const txWalletSel = document.getElementById('txWallet');
-  const txCategoryMainSel = document.getElementById('txCategoryMain');
-  const txSubcategorySel = document.getElementById('txSubcategory');
-  const loanPartyWrapper = document.getElementById('loanPartyWrapper');
-  const txPartyInput = document.getElementById('txParty');
-  const txSubmitBtn = document.getElementById('txSubmitBtn');
-  const txMessageEl = document.getElementById('txMessage');
-  const editHint = document.getElementById('editHint');
-
-  // Transfer
-  const transferForm = document.getElementById('transferForm');
-  const trFromSel = document.getElementById('trFrom');
-  const trToSel = document.getElementById('trTo');
-  const trAmountInput = document.getElementById('trAmount');
-  const trDateInput = document.getElementById('trDate');
-  const trNoteInput = document.getElementById('trNote');
-  const trMessageEl = document.getElementById('trMessage');
-
-  // History
-  const historyListEl = document.getElementById('historyList');
-  const historyEmptyEl = document.getElementById('historyEmpty');
-  const filterMonthInput = document.getElementById('filterMonth');
-  const filterWalletSel = document.getElementById('filterWallet');
-  const filterCategoryMainSel = document.getElementById('filterCategoryMain');
-  const filterSubcategorySel = document.getElementById('filterSubcategory');
-  const filterTextInput = document.getElementById('filterText');
-  const btnExportPdf = document.getElementById('btnExportPdf');
-
-  // Loan tab
-  const loanSummaryEl = document.getElementById('loanSummary');
-  const loanPartyListEl = document.getElementById('loanPartyList');
-  const loanEmptyEl = document.getElementById('loanEmpty');
-
-  // Category tab
-  const catMainListEl = document.getElementById('catMainList');
-  const catSubListEl = document.getElementById('catSubList');
-  const catEmptyEl = document.getElementById('catEmpty');
-  const catMainSelect = document.getElementById('catMain');
-  const catNameInput = document.getElementById('catName');
-  const catAddBtn = document.getElementById('catAddBtn');
-
-  // Calendar
-  const calMonthInput = document.getElementById('calMonth');
-  const calTodayBtn = document.getElementById('calTodayBtn');
-  const calendarGridEl = document.getElementById('calendarGrid');
-  const calendarSummaryEl = document.getElementById('calendarSummary');
-  let selectedCalendarDate = null;
-
-  // Settings
-  const settingsHomeEl = document.getElementById('settingsHome');
-  const settingsAccountViewEl = document.getElementById('settingsAccountView');
-  const settingsThemeViewEl = document.getElementById('settingsThemeView');
-  const settingsItemAccount = document.getElementById('settingsItemAccount');
-  const settingsItemTheme = document.getElementById('settingsItemTheme');
-  const settingsItemSignout = document.getElementById('settingsItemSignout');
-  const backFromAccount = document.getElementById('backFromAccount');
-  const backFromTheme = document.getElementById('backFromTheme');
-
-  const accountStatusEl = document.getElementById('accountStatus');
-  const authFormsEl = document.getElementById('authForms');
-  const accountActionsEl = document.getElementById('accountActions');
-  const currentUserEmailEl = document.getElementById('currentUserEmail');
-  const suEmailInput = document.getElementById('suEmail');
-  const suPasswordInput = document.getElementById('suPassword');
-  const siEmailInput = document.getElementById('siEmail');
-  const siPasswordInput = document.getElementById('siPassword');
-  const btnSignUp = document.getElementById('btnSignUp');
-  const btnSignIn = document.getElementById('btnSignIn');
-  const btnLogout = document.getElementById('btnLogout'); // inside accountActions via event
-  const btnBackup = document.getElementById('btnBackup');
-  const btnRestoreTrigger = document.getElementById('btnRestoreTrigger');
-  const restoreFileInput = document.getElementById('restoreFile');
-  const themeToggleBtn = document.getElementById('themeToggle');
-
-  // Charts
-  const typeCtx = document.getElementById('typeChart').getContext('2d');
-  const walletCtx = document.getElementById('walletChart').getContext('2d');
-
-  const typeData = { labels: ['Income', 'Expense', 'Loan', 'Investment'], datasets: [{ data: [0,0,0,0] }] };
-  const typeChart = new Chart(typeCtx, {
-    type: 'doughnut',
-    data: typeData,
-    options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { position: 'bottom' } } }
-  });
-
-  const walletData = { labels: [], datasets: [{ label: 'Net (wallet)', data: [] }] };
-  const walletChart = new Chart(walletCtx, {
-    type: 'bar',
-    data: walletData,
-    options: {
-      responsive: true,
-      maintainAspectRatio: false,
-      plugins: { legend: { display: false } },
-      scales: { y: { beginAtZero: true } }
-    }
-  });
-
-  // --------- Theme ----------
-  function applyTheme() {
-    document.body.setAttribute('data-theme', state.theme);
-  }
-
-  themeToggleBtn.addEventListener('click', () => {
-    state.theme = state.theme === 'dark' ? 'light' : 'dark';
-    saveState();
-    applyTheme();
-  });
-
-  // --------- Tabs ----------
-  tabButtons.forEach(btn => {
-    btn.addEventListener('click', () => {
-      tabButtons.forEach(b => b.classList.remove('active'));
-      sections.forEach(s => s.classList.remove('active'));
-      btn.classList.add('active');
-      document.getElementById(btn.dataset.target).classList.add('active');
-    });
-  });
-
-  // --------- Summary & Charts ----------
-  function updateSummaryAndCharts() {
-    let income = 0, expense = 0, loan = 0, invest = 0;
-    state.transactions.forEach(tx => {
-      const kind = tx.kind || 'normal';
-      if (kind === 'transfer') return; // ignore in main summary
-      const amt = tx.amount;
-      if (tx.type === 'income') income += amt;
-      if (tx.type === 'expense') expense += amt;
-      if (tx.type === 'loan') loan += amt;
-      if (tx.type === 'invest') invest += amt;
-    });
-    const net = income - expense;
-    const loanInv = loan + invest;
-
-    sumIncomeEl.textContent = formatAmount(income);
-    sumExpenseEl.textContent = formatAmount(expense);
-    sumNetEl.textContent = formatAmount(net);
-    sumLoanInvestEl.textContent = formatAmount(loanInv);
-
-    typeChart.data.datasets[0].data = [income, expense, loan, invest];
-    typeChart.update();
-
-    // wallet net calculation (income/expense + loan & invest effect + transfer)
-    const labels = [];
-    const data = [];
-    state.wallets.forEach(w => {
-      let netW = 0;
-      state.transactions.forEach(tx => {
-        const kind = tx.kind || 'normal';
-        const amt = tx.amount;
-        if (kind === 'transfer') {
-          if (tx.fromWalletId === w.id) netW -= amt;
-          if (tx.toWalletId === w.id) netW += amt;
-          return;
-        }
-        if (tx.walletId !== w.id) return;
-        if (tx.type === 'income') netW += amt;
-        else if (tx.type === 'expense') netW -= amt;
-        else if (tx.type === 'loan') {
-          const sub = getSubcategoryById(tx.subId);
-          const sid = sub ? sub.id : '';
-          if (sid.includes('loan-given')) netW -= amt;
-          else if (sid.includes('loan-taken')) netW += amt;
-        } else if (tx.type === 'invest') {
-          netW -= amt;
-        }
-      });
-      labels.push(w.name);
-      data.push(netW);
-    });
-    walletChart.data.labels = labels;
-    walletChart.data.datasets[0].data = data;
-    walletChart.update();
-  }
-
-  // --------- Budget ----------
-  function calcMonthlyExpense(month) {
-    let total = 0;
-    state.transactions.forEach(tx => {
-      const kind = tx.kind || 'normal';
-      if (kind === 'transfer') return;
-      if (tx.type === 'expense' && monthFromDate(tx.date) === month) {
-        total += tx.amount;
-      }
-    });
-    return total;
-  }
-
-  function updateBudgetUI() {
-    const month = budgetMonthInput.value || currentMonth();
-    if (!budgetMonthInput.value) budgetMonthInput.value = month;
-
-    const budget = state.budgets[month] || 0;
-    budgetAmountInput.value = budget || '';
-
-    const used = calcMonthlyExpense(month);
-    budgetUsedEl.textContent = formatAmount(used);
-    budgetLimitEl.textContent = budget ? formatAmount(budget) : 'Set নেই';
-
-    if (!budget) {
-      budgetStatusEl.textContent = 'No budget';
-      budgetStatusEl.className = 'muted';
-      return;
-    }
-
-    const pct = budget ? (used / budget) * 100 : 0;
-    let status = '';
-    let cls = 'muted';
-    if (used <= 0) {
-      status = 'No expense';
-      cls = 'muted';
-    } else if (pct < 80) {
-      status = 'OK';
-      cls = 'badge badge-income';
-    } else if (pct < 100) {
-      status = 'Warning';
-      cls = 'badge badge-invest';
-    } else {
-      status = 'Over Budget';
-      cls = 'badge badge-expense';
-    }
-    budgetStatusEl.textContent = `${status} (${pct.toFixed(0)}%)`;
-    budgetStatusEl.className = cls;
-  }
-
-  budgetMonthInput.addEventListener('input', updateBudgetUI);
-  budgetSaveBtn.addEventListener('click', () => {
-    const month = budgetMonthInput.value || currentMonth();
-    const amt = parseFloat(budgetAmountInput.value || '0');
-    if (!month) { alert('মাস নির্বাচন করুন'); return; }
-    if (amt < 0) { alert('Budget শূন্য বা এর বেশি দিন'); return; }
-    state.budgets[month] = amt;
-    saveState();
-    updateBudgetUI();
-    alert('Budget সেভ হয়েছে');
-  });
-
-  // --------- Wallets ----------
-  function renderWallets() {
-    walletListEl.innerHTML = '';
-    if (!state.wallets.length) {
-      walletEmptyEl.style.display = 'block';
-      return;
-    }
-    walletEmptyEl.style.display = 'none';
-
-    state.wallets.forEach(w => {
-      let wIncome = 0, wExpense = 0;
-      let netW = 0;
-      state.transactions.forEach(tx => {
-        const kind = tx.kind || 'normal';
-        const amt = tx.amount;
-        if (kind === 'transfer') {
-          if (tx.fromWalletId === w.id) netW -= amt;
-          if (tx.toWalletId === w.id) netW += amt;
-          return;
-        }
-        if (tx.walletId !== w.id) return;
-        if (tx.type === 'income') {
-          wIncome += amt;
-          netW += amt;
-        } else if (tx.type === 'expense') {
-          wExpense += amt;
-          netW -= amt;
-        } else if (tx.type === 'loan') {
-          const sub = getSubcategoryById(tx.subId);
-          const sid = sub ? sub.id : '';
-          if (sid.includes('loan-given')) {
-            netW -= amt;
-          } else if (sid.includes('loan-taken')) {
-            netW += amt;
-          }
-        } else if (tx.type === 'invest') {
-          netW -= amt;
-        }
-      });
-
-      const card = document.createElement('div');
-      card.className = 'wallet-card';
-
-      const top = document.createElement('div');
-      top.className = 'row-between';
-      const left = document.createElement('div');
-      left.innerHTML = `<div class="wallet-name">${w.name}</div>`;
-      const right = document.createElement('div');
-      right.className = 'wallet-net';
-      right.textContent = formatAmount(netW);
-      top.appendChild(left);
-      top.appendChild(right);
-      card.appendChild(top);
-
-      const line = document.createElement('div');
-      line.className = 'wallet-line';
-      line.textContent = `I: ${wIncome} | E: ${wExpense}`;
-      card.appendChild(line);
-
-      if (!w.builtin) {
-        const delRow = document.createElement('div');
-        delRow.className = 'row-between';
-        const txt = document.createElement('div');
-        txt.className = 'wallet-line';
-        txt.textContent = 'Custom wallet';
-        const btn = document.createElement('button');
-        btn.className = 'btn-danger btn-small';
-        btn.textContent = 'Del';
-        btn.onclick = () => {
-          if (!confirm('এই wallet মুছে ফেলতে চান? সংশ্লিষ্ট লেনদেনও ডিলেট হবে।')) return;
-          state.transactions = state.transactions.filter(tx =>
-            tx.walletId !== w.id && tx.fromWalletId !== w.id && tx.toWalletId !== w.id
-          );
-          state.wallets = state.wallets.filter(x => x.id !== w.id);
-          saveState();
-          refreshAll();
-        };
-        delRow.appendChild(txt);
-        delRow.appendChild(btn);
-        card.appendChild(delRow);
-      }
-
-      walletListEl.appendChild(card);
-    });
-  }
-
-  walletAddBtn.addEventListener('click', () => {
-    const name = walletNameInput.value.trim();
-    if (!name) { alert('Wallet নাম দিন'); return; }
-    state.wallets.push({ id: uid('w'), name, builtin: false });
-    walletNameInput.value = '';
-    saveState();
-    refreshAll();
-  });
-
-  // --------- Category & Sub ----------
-  function buildMainCategoryOptions(selectEl, includeAll) {
-    selectEl.innerHTML = '';
-    if (includeAll) {
-      const o = document.createElement('option');
-      o.value = '';
-      o.textContent = 'All';
-      selectEl.appendChild(o);
-    }
-    MAIN_CATEGORIES.forEach(cat => {
-      const o = document.createElement('option');
-      o.value = cat.id;
-      o.textContent = typeLabel(cat.id);
-      selectEl.appendChild(o);
-    });
-  }
-
-  function renderCategoryMainList() {
-    catMainListEl.innerHTML = '';
-    MAIN_CATEGORIES.forEach(main => {
-      const subs = getSubcategoriesByMain(main.id);
-      const div = document.createElement('div');
-      div.className = 'cat-main-item' + (main.id === activeCatMain ? ' active' : '');
-      div.dataset.main = main.id;
-      div.innerHTML = `
-        <span>${typeLabel(main.id)}</span>
-        <span class="cat-main-count">${subs.length} items</span>
-      `;
-      div.onclick = () => {
-        activeCatMain = main.id;
-        renderCategories();
-      };
-      catMainListEl.appendChild(div);
-    });
-  }
-
-  function renderCategories() {
-    renderCategoryMainList();
-    catSubListEl.innerHTML = '';
-    const groupSubs = getSubcategoriesByMain(activeCatMain);
-    if (!groupSubs.length) {
-      catEmptyEl.style.display = 'block';
-      return;
-    }
-    catEmptyEl.style.display = 'none';
-
-    groupSubs.forEach(s => {
-      const card = document.createElement('div');
-      card.className = 'card';
-
-      const header = document.createElement('div');
-      header.className = 'card-header';
-      header.innerHTML = `<div class="card-title">${s.name}${s.builtin ? ' (default)' : ''}</div>`;
-      card.appendChild(header);
-
-      const row = document.createElement('div');
-      row.className = 'row-between';
-      const left = document.createElement('div');
-      left.className = 'small-text muted';
-      left.textContent = 'ID: ' + s.id.slice(0, 8);
-      const actions = document.createElement('div');
-
-      const editBtn = document.createElement('button');
-      editBtn.className = 'btn-secondary btn-small';
-      editBtn.textContent = 'Edit';
-      editBtn.onclick = () => {
-        const newName = prompt('নতুন সাব-ক্যাটাগরি নাম দিন', s.name);
-        if (!newName) return;
-        s.name = newName.trim();
-        saveState();
-        refreshAll();
-      };
-      actions.appendChild(editBtn);
-
-      if (!s.builtin) {
-        const delBtn = document.createElement('button');
-        delBtn.className = 'btn-danger btn-small';
-        delBtn.style.marginLeft = '4px';
-        delBtn.textContent = 'Del';
-        delBtn.onclick = () => {
-          if (!confirm('এই সাব-ক্যাটাগরি ডিলেট করলে সংশ্লিষ্ট লেনদেনে সাব-ক্যাটাগরি null হয়ে যাবে। চালিয়ে যেতে চান?')) return;
-          state.subcategories = state.subcategories.filter(x => x.id !== s.id);
-          state.transactions.forEach(tx => {
-            if (tx.subId === s.id) tx.subId = null;
-          });
-          saveState();
-          refreshAll();
-        };
-        actions.appendChild(delBtn);
-      }
-
-      row.appendChild(left);
-      row.appendChild(actions);
-      card.appendChild(row);
-
-      catSubListEl.appendChild(card);
-    });
-  }
-
-  catAddBtn.addEventListener('click', () => {
-    const main = catMainSelect.value;
-    const name = catNameInput.value.trim();
-    if (!main) { alert('কোন Category সিলেক্ট করুন'); return; }
-    if (!name) { alert('Sub category নাম দিন'); return; }
-    state.subcategories.push({ id: uid('s'), name, main, builtin: false });
-    catNameInput.value = '';
-    saveState();
-    refreshAll();
-  });
-
-  // --------- Populate dropdowns ----------
-  function populateWalletSelects() {
-    txWalletSel.innerHTML = '';
-    trFromSel.innerHTML = '';
-    trToSel.innerHTML = '';
-    filterWalletSel.innerHTML = '<option value="">All</option>';
-
-    state.wallets.forEach(w => {
-      const o1 = document.createElement('option');
-      o1.value = w.id;
-      o1.textContent = w.name;
-      txWalletSel.appendChild(o1);
-
-      const o2 = document.createElement('option');
-      o2.value = w.id;
-      o2.textContent = w.name;
-      trFromSel.appendChild(o2);
-
-      const o3 = document.createElement('option');
-      o3.value = w.id;
-      o3.textContent = w.name;
-      trToSel.appendChild(o3);
-
-      const o4 = document.createElement('option');
-      o4.value = w.id;
-      o4.textContent = w.name;
-      filterWalletSel.appendChild(o4);
-    });
-  }
-
-  function populateCategoryMainSelects() {
-    buildMainCategoryOptions(txCategoryMainSel, false);
-    buildMainCategoryOptions(filterCategoryMainSel, true);
-    buildMainCategoryOptions(catMainSelect, false);
-  }
-
-  function populateTxSubcategories() {
-    const main = txCategoryMainSel.value || 'income';
-    txSubcategorySel.innerHTML = '';
-    const subs = getSubcategoriesByMain(main);
-    subs.forEach(s => {
-      const o = document.createElement('option');
-      o.value = s.id;
-      o.textContent = s.name;
-      txSubcategorySel.appendChild(o);
-    });
-    loanPartyWrapper.style.display = main === 'loan' ? 'block' : 'none';
-  }
-
-  function populateFilterSubcategories() {
-    const main = filterCategoryMainSel.value;
-    filterSubcategorySel.innerHTML = '';
-    const allOpt = document.createElement('option');
-    allOpt.value = '';
-    allOpt.textContent = 'All';
-    filterSubcategorySel.appendChild(allOpt);
-
-    state.subcategories.forEach(s => {
-      if (!main || s.main === main) {
-        const o = document.createElement('option');
-        o.value = s.id;
-        o.textContent = s.name;
-        filterSubcategorySel.appendChild(o);
-      }
-    });
-  }
-
-  txCategoryMainSel.addEventListener('input', populateTxSubcategories);
-  filterCategoryMainSel.addEventListener('input', () => {
-    populateFilterSubcategories();
-    renderHistory();
-  });
-
-  // --------- Transaction form ----------
-  function setToday() {
-    const today = new Date().toISOString().split('T')[0];
-    txDateInput.value = today;
-    trDateInput.value = today;
-  }
-
-  function resetTxForm() {
-    editIdInput.value = '';
-    editHint.style.display = 'none';
-    txSubmitBtn.textContent = 'সেভ করুন';
-    txAmountInput.value = '';
-    txNoteInput.value = '';
-    txPartyInput.value = '';
-    txMessageEl.style.display = 'none';
-    setToday();
-    txCategoryMainSel.value = 'income';
-    populateTxSubcategories();
-  }
-
-  txForm.addEventListener('submit', e => {
-    e.preventDefault();
-    const note = txNoteInput.value.trim();
-    const amount = parseFloat(txAmountInput.value || '0');
-    const date = txDateInput.value;
-    const walletId = txWalletSel.value;
-    const type = txCategoryMainSel.value;
-    const subId = txSubcategorySel.value;
-    const party = txPartyInput.value.trim();
-
-    if (!amount || amount <= 0) { alert('Amount সঠিকভাবে দিন'); return; }
-    if (!date) { alert('Date নির্বাচন করুন'); return; }
-    if (!walletId) { alert('Wallet নির্বাচন করুন'); return; }
-    if (!type) { alert('Category নির্বাচন করুন'); return; }
-    if (!subId) { alert('Sub category নির্বাচন করুন'); return; }
-    if (type === 'loan' && !party) { alert('Loan এর জন্য Party নাম অবশ্যই দিন'); return; }
-
-    const editingId = editIdInput.value;
-    if (editingId) {
-      const tx = state.transactions.find(t => t.id === editingId);
-      if (!tx) {
-        alert('Transaction পাওয়া যায়নি');
-      } else {
-        tx.note = note;
-        tx.amount = amount;
-        tx.date = date;
-        tx.walletId = walletId;
-        tx.type = type;
-        tx.subId = subId;
-        tx.party = type === 'loan' ? party : '';
-        tx.kind = 'normal';
-      }
-    } else {
-      state.transactions.push({
-        id: uid('t'),
-        note,
-        amount,
-        date,
-        walletId,
-        type,
-        subId,
-        party: type === 'loan' ? party : '',
-        kind: 'normal'
-      });
-    }
-
-    saveState();
-    resetTxForm();
-    refreshAll();
-
-    const month = monthFromDate(date);
-    const budget = state.budgets[month] || 0;
-    if (budget > 0) {
-      const used = calcMonthlyExpense(month);
-      if (used >= budget) {
-        alert('⚠️ এই মাসের ব্যয় আপনার Budget limit এর সমান বা বেশি হয়ে গেছে।');
-      }
-    }
-
-    txMessageEl.style.display = 'block';
-    txMessageEl.textContent = editingId ? 'লেনদেন আপডেট হয়েছে ✔' : 'লেনদেন সম্পূর্ণ হয়েছে ✔';
-    setTimeout(() => { txMessageEl.style.display = 'none'; }, 2500);
-  });
-
-  // --------- Transfer ----------
-  transferForm.addEventListener('submit', e => {
-    e.preventDefault();
-    const fromId = trFromSel.value;
-    const toId = trToSel.value;
-    const amount = parseFloat(trAmountInput.value || '0');
-    const date = trDateInput.value;
-    const note = trNoteInput.value.trim();
-
-    if (!fromId || !toId) { alert('From ও To Wallet নির্বাচন করুন'); return; }
-    if (fromId === toId) { alert('From ও To Wallet আলাদা হতে হবে'); return; }
-    if (!amount || amount <= 0) { alert('Amount ঠিকভাবে দিন'); return; }
-    if (!date) { alert('Date নির্বাচন করুন'); return; }
-
-    state.transactions.push({
-      id: uid('x'),
-      kind: 'transfer',
-      type: 'transfer',
-      amount,
-      date,
-      fromWalletId: fromId,
-      toWalletId: toId,
-      note
-    });
-
-    saveState();
-    trAmountInput.value = '';
-    trNoteInput.value = '';
-    trMessageEl.style.display = 'block';
-    trMessageEl.textContent = 'Transfer সম্পূর্ণ হয়েছে ✔';
-    setTimeout(() => { trMessageEl.style.display = 'none'; }, 2500);
-
-    refreshAll();
-  });
-
-  // --------- History ----------
-  function getFilteredTransactions() {
-    const month = filterMonthInput.value;
-    const walletId = filterWalletSel.value;
-    const mainCat = filterCategoryMainSel.value;
-    const subId = filterSubcategorySel.value;
-    const text = filterTextInput.value.toLowerCase();
-
-    const filtered = state.transactions.filter(tx => {
-      const kind = tx.kind || 'normal';
-
-      if (month && !tx.date.startsWith(month)) return false;
-      if (walletId) {
-        if (kind === 'transfer') {
-          if (tx.fromWalletId !== walletId && tx.toWalletId !== walletId) return false;
-        } else {
-          if (tx.walletId !== walletId) return false;
-        }
-      }
-      if (mainCat) {
-        if (kind === 'transfer') return false;
-        if (tx.type !== mainCat) return false;
-      }
-      if (subId) {
-        if (kind === 'transfer') return false;
-        if (tx.subId !== subId) return false;
-      }
-      if (text) {
-        const noteText = (tx.note || '').toLowerCase();
-        const sub = getSubcategoryById(tx.subId);
-        const subName = sub ? sub.name.toLowerCase() : '';
-        if (!noteText.includes(text) && !subName.includes(text)) return false;
-      }
-      return true;
-    }).sort((a,b) => (a.date < b.date ? 1 : -1));
-
-    return filtered;
-  }
-
-  function badgeClass(type) {
-    if (type === 'income') return 'badge badge-income';
-    if (type === 'expense') return 'badge badge-expense';
-    if (type === 'loan') return 'badge badge-loan';
-    if (type === 'invest') return 'badge badge-invest';
-    if (type === 'transfer') return 'badge badge-transfer';
-    return 'badge';
-  }
-
-  function renderHistory() {
-    historyListEl.innerHTML = '';
-    const filtered = getFilteredTransactions();
-    if (!filtered.length) {
-      historyEmptyEl.style.display = 'block';
-      return;
-    }
-    historyEmptyEl.style.display = 'none';
-
-    filtered.forEach(tx => {
-      const kind = tx.kind || 'normal';
-      const card = document.createElement('div');
-      card.className = 'card';
-
-      const header = document.createElement('div');
-      header.className = 'card-header';
-
-      if (kind === 'transfer') {
-        const fromW = getWalletById(tx.fromWalletId);
-        const toW = getWalletById(tx.toWalletId);
-        const left = document.createElement('div');
-        left.innerHTML = `
-          <div class="card-title">Transfer: ${fromW ? fromW.name : ''} → ${toW ? toW.name : ''}</div>
-          <div class="card-sub">${tx.date}</div>
-        `;
-        header.appendChild(left);
-
-        const right = document.createElement('div');
-        right.innerHTML = `
-          <div class="card-sub" style="text-align:right;">
-            <span class="${badgeClass('transfer')}">Transfer</span><br/>
-            <span class="summary-value">${formatAmount(tx.amount)}</span>
-          </div>
-        `;
-        header.appendChild(right);
-        card.appendChild(header);
-
-        if (tx.note) {
-          const noteDiv = document.createElement('div');
-          noteDiv.className = 'small-text';
-          noteDiv.textContent = 'Note: ' + tx.note;
-          card.appendChild(noteDiv);
-        }
-
-      } else {
-        const w = getWalletById(tx.walletId);
-        const sub = getSubcategoryById(tx.subId);
-
-        const left = document.createElement('div');
-        left.innerHTML = `
-          <div class="card-title">${sub ? sub.name : '(No Sub category)'}</div>
-          <div class="card-sub">${tx.date} • ${w ? w.name : '(No Wallet)'}</div>
-        `;
-        header.appendChild(left);
-
-        const right = document.createElement('div');
-        right.innerHTML = `
-          <div class="card-sub" style="text-align:right;">
-            <span class="${badgeClass(tx.type)}">${typeLabel(tx.type)}</span><br/>
-            <span class="summary-value">${formatAmount(tx.amount)}</span>
-          </div>
-        `;
-        header.appendChild(right);
-        card.appendChild(header);
-
-        if (tx.party && tx.type === 'loan') {
-          const p = document.createElement('div');
-          p.className = 'small-text';
-          p.textContent = 'Party: ' + tx.party;
-          card.appendChild(p);
-        }
-        if (tx.note) {
-          const noteDiv = document.createElement('div');
-          noteDiv.className = 'small-text';
-          noteDiv.textContent = 'Description: ' + tx.note;
-          card.appendChild(noteDiv);
-        }
-
-        const row = document.createElement('div');
-        row.className = 'row-between';
-        const m = document.createElement('div');
-        m.className = 'muted small-text';
-        m.textContent = 'ID: ' + tx.id.slice(0,8);
-        const actions = document.createElement('div');
-
-        const editBtn = document.createElement('button');
-        editBtn.className = 'btn-secondary btn-small';
-        editBtn.textContent = 'Edit';
-        editBtn.onclick = () => {
-          editIdInput.value = tx.id;
-          txNoteInput.value = tx.note || '';
-          txAmountInput.value = tx.amount;
-          txDateInput.value = tx.date;
-          txWalletSel.value = tx.walletId;
-          txCategoryMainSel.value = tx.type;
-          populateTxSubcategories();
-          if (tx.subId) txSubcategorySel.value = tx.subId;
-          txPartyInput.value = tx.party || '';
-          txSubmitBtn.textContent = 'Update';
-          editHint.style.display = 'block';
-
-          tabButtons.forEach(b => {
-            b.classList.remove('active');
-            if (b.dataset.target === 'tab-add') b.classList.add('active');
-          });
-          sections.forEach(s => s.classList.remove('active'));
-          document.getElementById('tab-add').classList.add('active');
-        };
-        actions.appendChild(editBtn);
-
-        const delBtn = document.createElement('button');
-        delBtn.className = 'btn-danger btn-small';
-        delBtn.style.marginLeft = '4px';
-        delBtn.textContent = 'Del';
-        delBtn.onclick = () => {
-          if (!confirm('এই ট্রানজেকশন ডিলেট করবেন?')) return;
-          state.transactions = state.transactions.filter(t => t.id !== tx.id);
-          saveState();
-          refreshAll();
-        };
-        actions.appendChild(delBtn);
-
-        row.appendChild(m);
-        row.appendChild(actions);
-        card.appendChild(row);
-      }
-
-      historyListEl.appendChild(card);
-    });
-  }
-
-  [filterMonthInput, filterWalletSel, filterSubcategorySel, filterTextInput]
-    .forEach(el => el.addEventListener('input', renderHistory));
-
-  // --------- PDF Export ----------
-  btnExportPdf.addEventListener('click', () => {
-    const rows = getFilteredTransactions();
-    if (!rows.length) {
-      alert('এক্সপোর্ট করার মতো কোনো লেনদেন নেই (ফিল্টার চেক করুন)');
-      return;
-    }
-    const { jsPDF } = window.jspdf;
-    const doc = new jsPDF();
-    doc.setFontSize(14);
-    doc.text('Budget Wallet Report', 14, 16);
-
-    let y = 24;
-    doc.setFontSize(10);
-    doc.text('Date', 8, y);
-    doc.text('Type', 28, y);
-    doc.text('Sub', 50, y);
-    doc.text('Wallet/Transfer', 110, y);
-    doc.text('Amount', 195, y, { align: 'right' });
-    y += 6;
-
-    rows.forEach(tx => {
-      const kind = tx.kind || 'normal';
-      if (y > 280) {
-        doc.addPage();
-        y = 20;
-      }
-      if (kind === 'transfer') {
-        const fromW = getWalletById(tx.fromWalletId);
-        const toW = getWalletById(tx.toWalletId);
-        doc.text(tx.date, 8, y);
-        doc.text('Transfer', 28, y);
-        doc.text('', 50, y);
-        doc.text((fromW ? fromW.name : '') + '→' + (toW ? toW.name : ''), 110, y);
-        doc.text(String(tx.amount), 195, y, { align: 'right' });
-        y += 5;
-        if (tx.note) {
-          doc.text('Note: ' + tx.note, 15, y);
-          y += 4;
-        }
-      } else {
-        const w = getWalletById(tx.walletId);
-        const sub = getSubcategoryById(tx.subId);
-        doc.text(tx.date, 8, y);
-        doc.text(typeLabel(tx.type), 28, y);
-        doc.text(sub ? sub.name : '', 50, y);
-        doc.text(w ? w.name : '', 110, y);
-        doc.text(String(tx.amount), 195, y, { align: 'right' });
-        y += 5;
-        if (tx.party && tx.type === 'loan') {
-          doc.text('Party: ' + tx.party, 15, y);
-          y += 4;
-        }
-        if (tx.note) {
-          doc.text('Desc: ' + tx.note, 15, y);
-          y += 4;
-        }
-      }
-      y += 2;
-    });
-
-    doc.save('budget-report.pdf');
-  });
-
-  // --------- Loan Tab ----------
-  function renderLoanTab() {
-    const loans = state.transactions.filter(tx => (tx.kind || 'normal') === 'normal' && tx.type === 'loan');
-    if (!loans.length) {
-      loanEmptyEl.style.display = 'block';
-      loanPartyListEl.innerHTML = '';
-      loanSummaryEl.innerHTML = '<div class="small-text">কোনো Loan লেনদেন নেই।</div>';
-      return;
-    }
-    loanEmptyEl.style.display = 'none';
-
-    let totalGiven = 0, totalTaken = 0;
-    const byParty = {};
-
-    loans.forEach(tx => {
-      const sub = getSubcategoryById(tx.subId);
-      const subId = sub ? sub.id : '';
-      const partyKey = tx.party || '(Unnamed)';
-
-      if (!byParty[partyKey]) byParty[partyKey] = { given: 0, taken: 0 };
-
-      if (subId.includes('loan-given')) {
-        totalGiven += tx.amount;
-        byParty[partyKey].given += tx.amount;
-      } else if (subId.includes('loan-taken')) {
-        totalTaken += tx.amount;
-        byParty[partyKey].taken += tx.amount;
-      } else {
-        byParty[partyKey].taken += tx.amount;
-        totalTaken += tx.amount;
-      }
-    });
-
-    const netAll = totalGiven - totalTaken;
-    loanSummaryEl.innerHTML = `
-      <div class="small-text">
-        মোট ধার দিয়েছি: ${formatAmount(totalGiven)}<br/>
-        মোট ধার নিয়েছি: ${formatAmount(totalTaken)}<br/>
-        Net (ধার দিয়েছি - ধার নিয়েছি): ${formatAmount(netAll)}<br/>
-        ${netAll >= 0
-          ? 'Net পজিটিভ → অন্যরা মোটামুটি আপনাকে এই পরিমাণ টাকা দিতে বাকী।'
-          : 'Net নেগেটিভ → মোটামুটি আপনি অন্যদের এই পরিমাণ টাকা পাওনা।'}
-      </div>
-    `;
-
-    loanPartyListEl.innerHTML = '';
-    Object.keys(byParty).forEach(party => {
-      const info = byParty[party];
-      const partyNet = info.given - info.taken;
-
-      const card = document.createElement('div');
-      card.className = 'card';
-
-      const header = document.createElement('div');
-      header.className = 'card-header';
-      header.innerHTML = `<div class="card-title">${party}</div>`;
-      card.appendChild(header);
-
-      const body = document.createElement('div');
-      body.className = 'small-text';
-      body.innerHTML = `
-        ধার দিয়েছি: ${formatAmount(info.given)}<br/>
-        ধার নিয়েছি: ${formatAmount(info.taken)}<br/>
-        Net: ${formatAmount(partyNet)} (${partyNet >= 0 ? 'তারা আপনাকে দিবে' : 'আপনি তাদের দিবেন'})
-      `;
-      card.appendChild(body);
-
-      loanPartyListEl.appendChild(card);
-    });
-  }
-
-  // --------- Calendar ----------
-  function renderCalendar() {
-    const monthStr = calMonthInput.value || currentMonth();
-    if (!calMonthInput.value) calMonthInput.value = monthStr;
-
-    const [yearStr, monthStrNum] = monthStr.split('-');
-    const year = parseInt(yearStr, 10);
-    const month = parseInt(monthStrNum, 10);
-
-    const firstDay = new Date(year, month - 1, 1);
-    const lastDate = new Date(year, month, 0).getDate();
-    const startWeekday = firstDay.getDay();
-
-    calendarGridEl.innerHTML = '';
-
-    const dayNames = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
-    dayNames.forEach(dn => {
-      const cell = document.createElement('div');
-      cell.className = 'cal-cell cal-cell-header';
-      cell.textContent = dn;
-      calendarGridEl.appendChild(cell);
-    });
-
-    for (let i = 0; i < startWeekday; i++) {
-      const empty = document.createElement('div');
-      empty.className = 'cal-cell cal-cell-empty';
-      calendarGridEl.appendChild(empty);
-    }
-
-    for (let d = 1; d <= lastDate; d++) {
-      const cell = document.createElement('div');
-      cell.className = 'cal-cell';
-      const daySpan = document.createElement('div');
-      daySpan.className = 'cal-cell-day';
-      daySpan.textContent = d;
-      cell.appendChild(daySpan);
-
-      const dayStr = monthStr + '-' + String(d).padStart(2, '0');
-      const dayTx = state.transactions.filter(tx => tx.date === dayStr);
-      if (dayTx.length) {
-        let inc = 0, exp = 0;
-        dayTx.forEach(tx => {
-          const kind = tx.kind || 'normal';
-          if (kind === 'transfer') return;
-          if (tx.type === 'income') inc += tx.amount;
-          if (tx.type === 'expense') exp += tx.amount;
-        });
-        const amtDiv = document.createElement('div');
-        amtDiv.className = 'cal-cell-amount';
-        amtDiv.textContent = `I:${inc} E:${exp}`;
-        cell.appendChild(amtDiv);
-      }
-
-      cell.dataset.date = dayStr;
-      cell.addEventListener('click', () => {
-        selectedCalendarDate = dayStr;
-        document.querySelectorAll('.cal-cell').forEach(c => c.classList.remove('cal-cell-selected'));
-        cell.classList.add('cal-cell-selected');
-        showDaySummary(dayStr);
-      });
-
-      if (selectedCalendarDate === dayStr) {
-        cell.classList.add('cal-cell-selected');
-      }
-
-      calendarGridEl.appendChild(cell);
-    }
-  }
-
-  function showDaySummary(dateStr) {
-    const dayTx = state.transactions.filter(tx => tx.date === dateStr);
-    if (!dayTx.length) {
-      calendarSummaryEl.innerHTML = `<div class="small-text">এই দিনে কোনো লেনদেন নেই (${dateStr})</div>`;
-      return;
-    }
-    let income = 0, expense = 0, loan = 0, invest = 0;
-    dayTx.forEach(tx => {
-      const kind = tx.kind || 'normal';
-      if (kind === 'transfer') return;
-      if (tx.type === 'income') income += tx.amount;
-      if (tx.type === 'expense') expense += tx.amount;
-      if (tx.type === 'loan') loan += tx.amount;
-      if (tx.type === 'invest') invest += tx.amount;
-    });
-    const net = income - expense;
-    calendarSummaryEl.innerHTML = `
-      <div class="small-text">
-        <strong>${dateStr}</strong> তারিখে সারাংশ:<br/>
-        Income: ${formatAmount(income)}<br/>
-        Expense: ${formatAmount(expense)}<br/>
-        Loan: ${formatAmount(loan)} | Invest: ${formatAmount(invest)}<br/>
-        Net (Income - Expense): ${formatAmount(net)}<br/>
-        মোট লেনদেন: ${dayTx.length} টি
-      </div>
-    `;
-  }
-
-  calMonthInput.addEventListener('input', () => {
-    selectedCalendarDate = null;
-    renderCalendar();
-  });
-  calTodayBtn.addEventListener('click', () => {
-    calMonthInput.value = currentMonth();
-    selectedCalendarDate = null;
-    renderCalendar();
-  });
-
-  // --------- Account / Settings ----------
-  function simpleHash(str) {
-    let h = 0;
-    for (let i = 0; i < str.length; i++) {
-      h = (h * 31 + str.charCodeAt(i)) | 0;
-    }
-    return String(h);
-  }
-
-  function updateAccountUI() {
-    if (state.currentUser) {
-      accountStatusEl.textContent = 'You are signed in.';
-      authFormsEl.style.display = 'none';
-      accountActionsEl.style.display = 'block';
-      currentUserEmailEl.textContent = state.currentUser;
-    } else {
-      accountStatusEl.textContent = 'You are not signed in.';
-      authFormsEl.style.display = 'block';
-      accountActionsEl.style.display = 'none';
-    }
-  }
-
-  settingsItemAccount.addEventListener('click', () => {
-    settingsHomeEl.style.display = 'block';
-    settingsAccountViewEl.style.display = 'block';
-    settingsHomeEl.style.display = 'none';
-  });
-  settingsItemTheme.addEventListener('click', () => {
-    settingsHomeEl.style.display = 'none';
-    settingsThemeViewEl.style.display = 'block';
-  });
-  backFromAccount.addEventListener('click', () => {
-    settingsAccountViewEl.style.display = 'none';
-    settingsHomeEl.style.display = 'block';
-  });
-  backFromTheme.addEventListener('click', () => {
-    settingsThemeViewEl.style.display = 'none';
-    settingsHomeEl.style.display = 'block';
-  });
-
-  settingsItemSignout.addEventListener('click', () => {
-    if (!state.currentUser) {
-      alert('আপনি এখন Sign in করা নেই।');
-      return;
-    }
-    if (!confirm('Sign out করতে চান?')) return;
-    state.currentUser = null;
-    saveState();
-    updateAccountUI();
-    alert('Sign out সম্পন্ন হয়েছে');
-  });
-
-  btnSignUp.addEventListener('click', () => {
-    const email = suEmailInput.value.trim();
-    const pwd = suPasswordInput.value;
-    if (!email || !pwd) { alert('Email ও Password দিন'); return; }
-    if (!email.includes('@')) { alert('সঠিক Email দিন'); return; }
-    if (state.users.find(u => u.email === email)) {
-      alert('এই Email দিয়ে আগে থেকেই Account আছে।');
-      return;
-    }
-    state.users.push({ email, passwordHash: simpleHash(pwd) });
-    state.currentUser = email;
-    saveState();
-    updateAccountUI();
-    alert('Account তৈরি হয়েছে (Local)। আপনি চাইলে এই Gmail দিয়ে Backup/Restore ব্যবহার করতে পারবেন।');
-  });
-
-  btnSignIn.addEventListener('click', () => {
-    const email = siEmailInput.value.trim();
-    const pwd = siPasswordInput.value;
-    if (!email || !pwd) { alert('Email ও Password দিন'); return; }
-    const user = state.users.find(u => u.email === email);
-    if (!user) { alert('এই Email দিয়ে Account পাওয়া যায়নি'); return; }
-    if (user.passwordHash !== simpleHash(pwd)) {
-      alert('Password মিলল না');
-      return;
-    }
-    state.currentUser = email;
-    saveState();
-    updateAccountUI();
-    alert('Sign in সফল হয়েছে');
-  });
-
-  // Backup/Restore
-  btnBackup.addEventListener('click', () => {
-    if (!state.currentUser) {
-      alert('Backup করতে আগে Sign In করুন');
-      return;
-    }
-    const dataStr = JSON.stringify(state);
-    const blob = new Blob([dataStr], { type: 'application/json' });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = 'budget-wallet-backup.json';
-    a.click();
-    URL.revokeObjectURL(url);
-  });
-
-  btnRestoreTrigger.addEventListener('click', () => {
-    if (!state.currentUser) {
-      alert('Restore করতে আগে Sign In করুন');
-      return;
-    }
-    restoreFileInput.click();
-  });
-
-  restoreFileInput.addEventListener('change', e => {
-    const file = e.target.files[0];
-    if (!file) return;
-    const reader = new FileReader();
-    reader.onload = evt => {
-      try {
-        const imported = JSON.parse(evt.target.result);
-        state = imported;
-        saveState();
-        applyTheme();
-        refreshAll();
-        alert('Restore সম্পন্ন হয়েছে');
-      } catch (err) {
-        alert('Restore করতে সমস্যা হয়েছে (JSON ফাইল ঠিক আছে কি না দেখুন)');
-      }
-    };
-    reader.readAsText(file);
-  });
-
-  // --------- Global refresh ----------
-  function refreshAll() {
-    populateWalletSelects();
-    populateCategoryMainSelects();
-    populateTxSubcategories();
-    populateFilterSubcategories();
-    renderWallets();
-    renderCategories();
-    renderHistory();
-    renderLoanTab();
-    updateSummaryAndCharts();
-    updateBudgetUI();
-    renderCalendar();
-    updateAccountUI();
-  }
-
-  // --------- Init ----------
-  loadState();
+document.getElementById('themeToggle')?.addEventListener('click',()=>{
+  state.theme = state.theme==='dark'?'light':'dark';
   applyTheme();
-  setToday();
-  const cm = currentMonth();
-  if (!filterMonthInput.value) filterMonthInput.value = cm;
-  if (!budgetMonthInput.value) budgetMonthInput.value = cm;
-  if (!calMonthInput.value) calMonthInput.value = cm;
-  refreshAll();
+  saveState();
+});
+
+/* ================= TABS ================= */
+
+document.querySelectorAll('.tab-btn').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+    document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById(btn.dataset.target).classList.add('active');
+  });
+});
+/* ================= SUMMARY ================= */
+
+function updateSummary(){
+  let income=0, expense=0, loan=0, invest=0;
+
+  state.transactions.forEach(tx=>{
+    if(tx.type==='income') income+=tx.amount;
+    if(tx.type==='expense') expense+=tx.amount;
+    if(tx.type==='loan') loan+=tx.amount;
+    if(tx.type==='invest') invest+=tx.amount;
+  });
+
+  document.getElementById('sumIncome').innerText = formatAmount(income);
+  document.getElementById('sumExpense').innerText = formatAmount(expense);
+  document.getElementById('sumLoan').innerText = formatAmount(loan);
+  document.getElementById('sumInvest').innerText = formatAmount(invest);
+  document.getElementById('sumNet').innerText = formatAmount(income-expense);
+
+  typeChart.data.datasets[0].data = [income,expense,loan,invest];
+  typeChart.update();
+}
+
+/* ================= CHART ================= */
+
+const typeChart = new Chart(
+  document.getElementById('typeChart').getContext('2d'),
+  {
+    type:'doughnut',
+    data:{
+      labels:['Income','Expense','Loan','Investment'],
+      datasets:[{data:[0,0,0,0]}]
+    }
+  }
+);
+
+/* ================= ADD TRANSACTION ================= */
+
+document.getElementById('txForm').addEventListener('submit',e=>{
+  e.preventDefault();
+
+  const tx = {
+    id: uid('t'),
+    note: txNote.value,
+    amount: +txAmount.value,
+    date: txDate.value,
+    walletId: txWallet.value,
+    type: txCategoryMain.value,
+    subId: txSubcategory.value,
+    party: txParty.value || ''
+  };
+
+  if(!tx.amount || !tx.date) return alert('ডাটা ঠিক নয়');
+
+  state.transactions.push(tx);
+  saveState();
+  renderAll();
+});
+
+/* ================= HISTORY ================= */
+
+function renderHistory(){
+  const box = document.getElementById('historyList');
+  box.innerHTML='';
+
+  if(!state.transactions.length){
+    historyEmpty.style.display='block';
+    return;
+  }
+
+  historyEmpty.style.display='none';
+
+  state.transactions.slice().reverse().forEach(tx=>{
+    const d = document.createElement('div');
+    d.className='card';
+    d.innerHTML = `
+      <b>${typeLabel(tx.type)}</b> : ${formatAmount(tx.amount)}<br>
+      <span class="small">${tx.date} • ${tx.note}</span>
+    `;
+    box.appendChild(d);
+  });
+}
+
+/* ================= LOAN ================= */
+
+function renderLoan(){
+  const box = document.getElementById('loanPartyList');
+  box.innerHTML='';
+
+  const loans = state.transactions.filter(t=>t.type==='loan');
+  if(!loans.length){
+    loanEmpty.style.display='block';
+    return;
+  }
+  loanEmpty.style.display='none';
+
+  let given=0, taken=0;
+  loans.forEach(t=>{
+    if(t.subId.includes('given')) given+=t.amount;
+    else taken+=t.amount;
+  });
+
+  loanSummary.innerHTML = `
+    মোট ধার দিয়েছি: ${formatAmount(given)}<br>
+    মোট ধার নিয়েছি: ${formatAmount(taken)}<br>
+    Net: ${formatAmount(given-taken)}
+  `;
+}
+/* ================= PDF EXPORT ================= */
+
+btnExportPdf.addEventListener('click',()=>{
+  const { jsPDF } = window.jspdf;
+  const doc = new jsPDF();
+
+  let y = 15;
+  doc.text('Budget Wallet History',105,y,{align:'center'});
+  y+=10;
+
+  state.transactions.forEach(tx=>{
+    if(y>280){ doc.addPage(); y=15; }
+    doc.text(`${tx.date} | ${typeLabel(tx.type)} | ${tx.amount}`,10,y);
+    if(tx.note){
+      y+=5;
+      doc.text('Note: '+tx.note,14,y);
+    }
+    y+=8;
+  });
+
+  doc.save('budget-wallet.pdf');
+});
+
+/* ================= RENDER ALL ================= */
+
+function renderAll(){
+  updateSummary();
+  renderHistory();
+  renderLoan();
+}
+
+renderAll();
 </script>
+</div>
 </body>
 </html>
